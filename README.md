@@ -1,2 +1,2 @@
 # brand-lens
-coming soon....
+Brand lens is the project that i represented in a Hackathon
